@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeLite_Workspace Name="PRACTICA1_ESTRUCTURAS DE DATOS" Database="" Version="10000">
-  <Project Name="PRACTICA1_ESTRUCTURASDATOS" Path="PRACTICA1_ESTRUCTURASDATOS/PRACTICA1_ESTRUCTURASDATOS.project" Active="No"/>
   <Project Name="ejemplo01" Path="ejemplo01/ejemplo01.project" Active="No"/>
   <Project Name="ejemplo02" Path="ejemplo02/ejemplo02.project" Active="No"/>
   <Project Name="ejemplo03" Path="ejemplo03/ejemplo03.project" Active="No"/>
@@ -8,11 +7,18 @@
   <Project Name="ejemplo05" Path="ejemplo05/ejemplo05.project" Active="No"/>
   <Project Name="ejemplo06" Path="ejemplo06/ejemplo06.project" Active="No"/>
   <Project Name="ejemplo07" Path="ejemplo07/ejemplo07.project" Active="No"/>
-  <Project Name="ejemplo08" Path="ejemplo08/ejemplo08.project" Active="Yes"/>
+  <Project Name="ejemplo08" Path="ejemplo08/ejemplo08.project" Active="No"/>
+  <VirtualDirectory Name="Sesion2">
+    <Project Name="ejemploPasoPorReferencia" Path="ejemploPasoPorReferencia/ejemploPasoPorReferencia.project" Active="No"/>
+    <Project Name="ejemploPasodeArgumentos" Path="ejemploPasodeArgumentos/ejemploPasodeArgumentos.project" Active="Yes"/>
+    <Project Name="Ejemplo09" Path="Ejemplo09/Ejemplo09.project" Active="No"/>
+    <Project Name="Ejemplo10" Path="Ejemplo10/Ejemplo10.project" Active="No"/>
+    <Project Name="Ejemplo11" Path="Ejemplo11/Ejemplo11.project" Active="No"/>
+    <Project Name="Ejemplo12" Path="Ejemplo12/Ejemplo12.project" Active="No"/>
+  </VirtualDirectory>
   <BuildMatrix>
     <WorkspaceConfiguration Name="Debug">
       <Environment/>
-      <Project Name="PRACTICA1_ESTRUCTURASDATOS" ConfigName="Debug"/>
       <Project Name="ejemplo01" ConfigName="Debug"/>
       <Project Name="ejemplo02" ConfigName="Debug"/>
       <Project Name="ejemplo03" ConfigName="Debug"/>
@@ -21,10 +27,16 @@
       <Project Name="ejemplo06" ConfigName="Debug"/>
       <Project Name="ejemplo07" ConfigName="Debug"/>
       <Project Name="ejemplo08" ConfigName="Debug"/>
+      <Project Name="PRACTICA2_ESTRUCTURASDEDATOS" ConfigName="Debug"/>
+      <Project Name="ejemploPasoPorReferencia" ConfigName="Debug"/>
+      <Project Name="ejemploPasodeArgumentos" ConfigName="Debug"/>
+      <Project Name="Ejemplo09" ConfigName="Debug"/>
+      <Project Name="Ejemplo10" ConfigName="Debug"/>
+      <Project Name="Ejemplo11" ConfigName="Debug"/>
+      <Project Name="Ejemplo12" ConfigName="Debug"/>
     </WorkspaceConfiguration>
     <WorkspaceConfiguration Name="Release">
       <Environment/>
-      <Project Name="PRACTICA1_ESTRUCTURASDATOS" ConfigName="Release"/>
       <Project Name="ejemplo01" ConfigName="Release"/>
       <Project Name="ejemplo02" ConfigName="Release"/>
       <Project Name="ejemplo03" ConfigName="Release"/>
@@ -33,6 +45,13 @@
       <Project Name="ejemplo06" ConfigName="Release"/>
       <Project Name="ejemplo07" ConfigName="Release"/>
       <Project Name="ejemplo08" ConfigName="Release"/>
+      <Project Name="PRACTICA2_ESTRUCTURASDEDATOS" ConfigName="Release"/>
+      <Project Name="ejemploPasoPorReferencia" ConfigName="Release"/>
+      <Project Name="ejemploPasodeArgumentos" ConfigName="Release"/>
+      <Project Name="Ejemplo09" ConfigName="Release"/>
+      <Project Name="Ejemplo10" ConfigName="Release"/>
+      <Project Name="Ejemplo11" ConfigName="Release"/>
+      <Project Name="Ejemplo12" ConfigName="Release"/>
     </WorkspaceConfiguration>
   </BuildMatrix>
 </CodeLite_Workspace>
